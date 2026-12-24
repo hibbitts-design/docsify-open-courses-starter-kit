@@ -1,5 +1,12 @@
 # Changelog
 
+## [v1.2.23](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.23)
+### XX/XX/2027
+
+**Bugfix:**
+* The page Table of Contents fits very narrow windows, with or without a sidebar
+* The ReadMe gives the right setting to show it on every page (`var ToC = true;`)
+
 ## [v1.2.22](https://github.com/hibbitts-design/docsify-open-courses-starter-kit/releases/tag/v1.2.22)
 ### 12/22/2026
 
